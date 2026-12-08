@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sama Beach - Eventos</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        samaBlue: '#0f2c59',
+                        samaYellow: '#facc15',
+                        samaDarkBlue: '#091c38'
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome para Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased min-h-screen flex flex-col justify-between">
+
+    <!-- Cabeçalho -->
+    <header class="bg-samaDarkBlue text-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <span class="text-xl font-black tracking-wider uppercase text-samaYellow">SAMA <span class="text-white">Beach</span></span>
+            </a>
+            <nav class="hidden md:flex space-x-6 text-sm font-semibold">
+                <a href="index.html" class="hover:text-samaYellow transition">Início</a>
+                <a href="eventos.html" class="text-samaYellow transition">Eventos</a>
+                <a href="index.html#contato" class="hover:text-samaYellow transition">Contato</a>
+            </nav>
+                   </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="flex-grow max-w-7xl mx-auto px-4 py-10 w-full">
+        <!-- Título da Seção -->
+        <div class="text-center mb-12">
+            <span class="bg-samaBlue/10 text-samaBlue text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Esportes de Areia & Lazer</span>
+            <h1 class="text-3xl md:text-5xl font-extrabold text-samaDarkBlue mt-2">Próximos Eventos</h1>
+            <p class="text-gray-600 mt-2 max-w-xl mx-auto">Fique por dentro de tudo o que rola na areia do Sama Beach. Encontros, lazer e muito mais!</p>
+        </div>
+
+        <!-- Grade de Eventos -->
+        <div class="grid grid-cols-1 gap-8 max-w-2xl mx-auto">
+            
+            <!-- Evento: Tuesday Talk -->
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100 flex flex-col justify-between transition transform hover:-translate-y-1">
+                <div>
+                    <!-- Imagem do Flyer -->
+                    <div class="relative overflow-hidden group bg-gray-900">
+                        <img src="evento-tuesday-talk.jpeg" alt="Tuesday Talk - América Idiomas x Sama Beach" class="w-full h-80 object-cover object-center group-hover:scale-105 transition duration-300">
+                        <div class="absolute top-4 right-4 bg-samaBlue text-white font-extrabold text-xs px-3 py-1.5 rounded-full shadow-md uppercase tracking-wide">
+                            Cultura & Idiomas
+                        </div>
+                    </div>
+                    <!-- Informações -->
+                    <div class="p-6">
+                        <div class="flex items-center text-samaBlue font-semibold text-sm mb-2">
+                            <i class="fa-regular fa-calendar-days mr-2"></i> Terça-feira • 19h30
+                        </div>
+                        <h2 class="text-2xl font-bold text-samaDarkBlue mb-3">Tuesday Talk (Roda de Conversa em Inglês)</h2>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                           Quer praticar inglês, mas quase nunca encontra um lugar para simplesmente falar?
+
+Chegou o <b>Tuesday Talk!</b> Em uma parceria especial com a <b>América Idiomas</b>, criamos um espaço perfeito para você trocar ideias, conhecer novas pessoas e destravar o seu inglês de um jeito leve, divertido e descontraído.
+                        </p>
+                    </div>
+                </div>
+                <div class="px-6 pb-6 pt-0">
+                    <a href="https://wa.me/" target="_blank" class="block text-center w-full bg-samaBlue hover:bg-samaDarkBlue text-white font-bold py-3 px-4 rounded-xl shadow transition duration-200">
+                        <i class="fa-brands  mr-2 text-samaYellow"></i> Garantir Presença
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-samaDarkBlue text-white text-center py-6 mt-16 border-t border-gray-800">
+        <p class="text-sm text-gray-400">&copy; 2026 Sama Beach Esportes de Areia. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
