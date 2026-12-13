@@ -768,6 +768,82 @@
       margin-bottom: 4px;
     }
 
+    /* === ANUNCIE NO SAMA === */
+    .advertise-box {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 44px;
+      align-items: center;
+      background: #fff;
+      border-radius: 28px;
+      padding: 40px;
+      border: 1px solid rgba(5, 35, 64, .08);
+      box-shadow: var(--shadow-md);
+    }
+
+    .advertise-copy p {
+      color: var(--muted);
+      font-size: 1.04rem;
+      line-height: 1.7;
+      margin-bottom: 18px;
+    }
+
+    .advertise-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .advertise-list li {
+      color: var(--ink);
+      font-weight: 600;
+      font-size: .96rem;
+    }
+
+    .advertise-note {
+      font-size: .86rem !important;
+      color: var(--muted);
+      margin-top: 14px;
+      margin-bottom: 0 !important;
+    }
+
+    .advertise-mockup {
+      position: relative;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      border: 3px solid var(--sand);
+    }
+
+    .advertise-mockup img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .advertise-mockup-badge {
+      position: absolute;
+      left: 14px;
+      bottom: 14px;
+      background: rgba(5, 35, 64, .9);
+      color: #fff;
+      font-size: .78rem;
+      font-weight: 700;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid rgba(244, 196, 0, .4);
+      backdrop-filter: blur(8px);
+    }
+
+    @media (max-width: 900px) {
+      .advertise-box {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 26px;
+      }
+    }
+
     /* === FOOTER === */
     footer {
       background: var(--darker);
@@ -1108,6 +1184,32 @@
     </div>
   </section>
 
+  <section id="anuncie">
+    <div class="container">
+      <div class="section-title reveal">
+        <div class="eyebrow">Para empresas</div>
+        <h2>Sua empresa em evidência no Sama Beach!</h2>
+      </div>
+      <div class="advertise-box reveal">
+        <div class="advertise-copy">
+          <p>Coloque o banner da sua empresa nas quadras do <strong>Sama Beach</strong> e divulgue sua marca para quem joga, frequenta nosso bar e acompanha nossas fotos e vídeos nas redes sociais.</p>
+          <p><strong>Mais visibilidade, mais presença e sua marca conectada a um espaço de esporte, lazer e convivência.</strong></p>
+          <ul class="advertise-list">
+            <li>📍 Visibilidade diária nas 5 quadras de areia</li>
+            <li>📸 Presença natural nas fotos e vídeos do Instagram</li>
+            <li>🤝 Público local ativo de São Manuel</li>
+          </ul>
+          <a class="btn primary" href="https://chat.whatsapp.com/KV98mlWWywq8FakyG6CsCs" target="_blank" rel="noopener noreferrer">💬 Quero anunciar minha marca</a>
+          <p class="advertise-note">*Espaço em medida padrão no alambrado. Confecção do banner por conta do anunciante.</p>
+        </div>
+        <div class="advertise-mockup">
+          <img src="anuncie-mockup.jpg" alt="Mockup de banner para anunciantes nas quadras do Sama Beach">
+          <span class="advertise-mockup-badge">Espaço para banner nas quadras</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="contato" class="dark">
     <div class="container">
       <div class="section-title reveal">
@@ -1147,6 +1249,7 @@
         <p style="font-size:.9rem;margin-top:4px;color:rgba(255,255,255,.65)">Esportes de areia • São Manuel-SP</p>
       </div>
       <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+        <a class="social" href="#anuncie">📢 Anuncie no Sama</a>
         <a class="social" href="eventos.html">📅 Próximos Eventos</a>
         <a class="social" href="https://www.instagram.com/sama.beachsports/" target="_blank" rel="noopener noreferrer">📸 @sama.beachsports</a>
       </div>
